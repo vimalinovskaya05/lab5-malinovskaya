@@ -1,16 +1,19 @@
 #include <iostream>
 using namespace std;
 
-void scoreGoal(int& goals) {
-    goals = goals + 1;
+int result(int first, int second) {
+    return first + second;
+}
+
+int result(int first, int second, int third) {
+    return first + second + third;
 }
 
 int main() {
-    int goals;
-    cout << "Введите количество голов: ";
-    cin >> goals;
-    cout << "До: " << goals << endl;
-    scoreGoal(goals);
-    cout << "После: " << goals << endl;
+    int a, b, c;
+    cout << "Введите очки за три раунда: ";
+    cin >> a >> b >> c;
+    cout << "За 2 раунда: " << result(a, b) << endl;
+    cout << "За 3 раунда: " << result(a, b, c) << endl;
     return 0;
 }

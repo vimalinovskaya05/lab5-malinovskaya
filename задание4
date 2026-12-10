@@ -1,7 +1,6 @@
 #include <iostream>
 using namespace std;
 
-// team по умолчанию = 1
 void showPlayer(int number, int team = 1) {
     cout << "Игрок номер " << number
          << ", команда " << team << endl;
@@ -9,24 +8,9 @@ void showPlayer(int number, int team = 1) {
 
 int main() {
     int number, team;
-    cout << "Введите номер игрока: ";
-    cin >> number;
-    if (number < 1) {
-        cout << "Ошибка ввода" << endl;
-        return 0;
-    }
-
-    cout << "Введите номер команды (0 — использовать по умолчанию): ";
-    cin >> team;
-
-    if (team == 0) {
-        showPlayer(number);          // team = 1 по умолчанию
-    } else if (team < 0) {
-        cout << "Ошибка ввода" << endl;
-        return 0;
-    } else {
-        showPlayer(number, team);    // team задана явно
-    }
-
+    cout << "Введите номер игрока и команду: ";
+    cin >> number >> team;
+    showPlayer(number);
+    showPlayer(number, team);
     return 0;
 }

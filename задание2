@@ -1,0 +1,26 @@
+#include <iostream>
+using namespace std;
+
+// увеличивает количество голов на 1 (передача по ссылке)
+void scoreGoal(int& goals) {
+    goals = goals + 1;
+}
+
+int main() {
+    int goals;
+    cout << "Введите текущее количество голов: ";
+    cin >> goals;
+
+    if (goals < 0) {
+        cout << "Ошибка ввода" << endl;
+        return 0;
+    }
+
+    cout << "До: " << goals << endl;
+    scoreGoal(goals);
+    cout << "После первого гола: " << goals << endl;
+    scoreGoal(goals);
+    cout << "После второго гола: " << goals << endl;
+
+    return 0;
+}

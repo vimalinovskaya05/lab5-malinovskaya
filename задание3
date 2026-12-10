@@ -1,28 +1,16 @@
 #include <iostream>
 using namespace std;
 
-// сумма очков за два раунда
-int result(int first, int second) {
-    return first + second;
-}
-
-// сумма очков за три раунда
-int result(int first, int second, int third) {
-    return first + second + third;
+void scoreGoal(int& goals) {
+    goals = goals + 1;
 }
 
 int main() {
-    int a, b, c;
-    cout << "Введите очки за три раунда: ";
-    cin >> a >> b >> c;
-
-    if (a < 0 || b < 0 || c < 0) {
-        cout << "Ошибка ввода" << endl;
-        return 0;
-    }
-
-    cout << "Сумма за 2 раунда (a+b): " << result(a, b) << endl;
-    cout << "Сумма за 3 раунда: " << result(a, b, c) << endl;
-
+    int goals;
+    cout << "Введите количество голов: ";
+    cin >> goals;
+    cout << "До: " << goals << endl;
+    scoreGoal(goals);
+    cout << "После: " << goals << endl;
     return 0;
 }

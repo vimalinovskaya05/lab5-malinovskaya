@@ -1,0 +1,21 @@
+#include <iostream>
+using namespace std;
+
+// возвращает количество очков команды
+int points(int wins, int pointsPerWin) {
+    return wins * pointsPerWin;
+}
+
+int main() {
+    int wins, pointsPerWin;
+    cout << "Введите количество побед и очков за победу: ";
+    cin >> wins >> pointsPerWin;
+
+    if (wins < 0 || pointsPerWin < 0) {
+        cout << "Ошибка ввода" << endl;
+        return 0;
+    }
+
+    cout << "Очки команды: " << points(wins, pointsPerWin) << endl;
+    return 0;
+}
